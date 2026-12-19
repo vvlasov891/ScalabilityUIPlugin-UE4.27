@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ScalabilityUIPlugin.cpp.obj": [
+			"ScalabilityUI.cpp.obj",
+			"ScalabilityUIPanel.cpp.obj"
+		]
+	}
+}

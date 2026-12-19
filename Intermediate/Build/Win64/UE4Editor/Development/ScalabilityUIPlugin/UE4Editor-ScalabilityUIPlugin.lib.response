@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-ScalabilityUIPlugin.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"F:\FModel\Project\CPP\ptest\ScalabilityUIpTest\Intermediate\Build\Win64\ScalabilityUIpTestEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"F:\FModel\Project\CPP\ptest\ScalabilityUIpTest\Plugins\ScalabilityUIPlugin\Intermediate\Build\Win64\UE4Editor\Development\ScalabilityUIPlugin\Module.ScalabilityUIPlugin.cpp.obj"
+"F:\FModel\Project\CPP\ptest\ScalabilityUIpTest\Plugins\ScalabilityUIPlugin\Intermediate\Build\Win64\UE4Editor\Development\ScalabilityUIPlugin\Default.rc2.res"
+/OUT:"F:\FModel\Project\CPP\ptest\ScalabilityUIpTest\Plugins\ScalabilityUIPlugin\Intermediate\Build\Win64\UE4Editor\Development\ScalabilityUIPlugin\UE4Editor-ScalabilityUIPlugin.lib"
